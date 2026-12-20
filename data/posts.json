@@ -1,0 +1,90 @@
+[
+  {
+    "id": "seed-wakayama-gov-1",
+    "authorId": "gov-miyazaki",
+    "platform": "web",
+    "title": "知事記者会見（2026年10月20日）",
+    "text": "知事の大韓民国釜山広域市訪問、ドローン及び3Dデジタルマーケティングを活用した遊休施設の利活用促進に係る実証、和歌山県スポーツマッチング等について発表しました。",
+    "url": "https://www.pref.wakayama.lg.jp/chiji/press/08/20261020.html",
+    "publishedAt": "2026-10-20T05:00:00.000Z",
+    "tags": ["知事記者会見", "和歌山県政", "DX"],
+    "source": "seed"
+  },
+  {
+    "id": "seed-wakayama-gov-2",
+    "authorId": "gov-miyazaki",
+    "platform": "youtube",
+    "title": "知事定例記者会見（和歌山県公式チャンネル）",
+    "text": "和歌山県公式YouTubeチャンネルにて知事定例記者会見の動画を公開しています。県政の最新トピックや重要施策をノーカットでご覧いただけます。",
+    "url": "https://www.youtube.com/@PrefWakayama/videos",
+    "publishedAt": "2026-11-04T06:00:00.000Z",
+    "tags": ["知事記者会見", "YouTube", "和歌山県"],
+    "source": "seed"
+  },
+  {
+    "id": "seed-wakayama-city-1",
+    "authorId": "mayor-wakayama",
+    "platform": "youtube",
+    "title": "和歌山市公式チャンネル 最新広報動画",
+    "text": "和歌山市公式チャンネルより、市政情報・人権啓発番組・イベント案内などの広報動画を随時配信しています。",
+    "url": "https://www.youtube.com/@wakayamacitychannel/videos",
+    "publishedAt": "2026-11-25T03:00:00.000Z",
+    "tags": ["和歌山市", "広報", "YouTube"],
+    "source": "seed"
+  },
+  {
+    "id": "seed-hashimoto-1",
+    "authorId": "mayor-hashimoto",
+    "platform": "web",
+    "title": "橋本市 年末年始の業務案内・新着お知らせ",
+    "text": "橋本市公式サイトにて、年末年始の業務案内や国民健康保険の脳ドック助成申込などの最新情報を公開しています。",
+    "url": "https://www.city.hashimoto.lg.jp/",
+    "publishedAt": "2026-11-24T01:00:00.000Z",
+    "tags": ["橋本市", "お知らせ", "暮らし"],
+    "source": "seed"
+  },
+  {
+    "id": "seed-shingu-1",
+    "authorId": "mayor-shingu",
+    "platform": "web",
+    "title": "新宮市 マイナンバーカードを利用した税証明オンライン申請を開始",
+    "text": "令和8年10月より、マイナンバーカードを利用してオンラインで各種税証明書の交付申請を行うことができるようになりました。",
+    "url": "https://www.city.shingu.lg.jp/divinfolist/7",
+    "publishedAt": "2026-10-15T02:00:00.000Z",
+    "tags": ["新宮市", "DX", "オンライン申請"],
+    "source": "seed"
+  },
+  {
+    "id": "seed-assembly-1",
+    "authorId": "asm-hori-tatsuo",
+    "platform": "web",
+    "title": "和歌山県議会 議員名簿・委員会名簿を更新",
+    "text": "和歌山県議会公式サイトにて、選挙区別名簿・会派別名簿・委員会名簿等の最新情報を更新しました。",
+    "url": "https://www.pref.wakayama.lg.jp/prefg/200100/cms/d00213187.html",
+    "publishedAt": "2026-09-30T03:00:00.000Z",
+    "tags": ["和歌山県議会", "議会情報"],
+    "source": "seed"
+  },
+  {
+    "id": "seed-hayashi-yumi-1",
+    "authorId": "asm-hayashi-yumi",
+    "platform": "web",
+    "title": "林 佑美 議員 公式プロフィール・SNSリンク",
+    "text": "和歌山市選挙区選出の林佑美県議会議員の公式ページです。公式HP・X・Facebook・Instagram等から日々の活動をご覧いただけます。",
+    "url": "https://new-kokumin.jp/member/hayashi-yumi",
+    "publishedAt": "2026-10-01T04:00:00.000Z",
+    "tags": ["和歌山市", "県議会", "SNS"],
+    "source": "seed"
+  },
+  {
+    "id": "seed-uraguchi-1",
+    "authorId": "asm-uraguchi-koten",
+    "platform": "web",
+    "title": "浦口 高典 議員 公式プロフィール・SNSリンク",
+    "text": "和歌山市選挙区選出の浦口高典県議会議員の公式ページです。公式HP・Facebook等から県政報告をご覧いただけます。",
+    "url": "https://new-kokumin.jp/member/uraguchi-koten",
+    "publishedAt": "2026-10-01T03:30:00.000Z",
+    "tags": ["和歌山市", "県議会", "SNS"],
+    "source": "seed"
+  }
+]
